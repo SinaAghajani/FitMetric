@@ -1,4 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FitMetric
+
+FitMetric is a modern and responsive fitness assessment web application built with Next.js and TypeScript.
+
+The application allows users to enter basic information such as age, gender, height, weight, activity level, weekly exercise, and fitness goals. Based on these inputs, FitMetric calculates and presents a simple overview of the user's physical status.
+
+## Features
+
+- BMI calculation and classification
+- Healthy weight range calculation
+- Ideal weight estimation
+- BMR calculation
+- TDEE estimation
+- Recommended daily calorie intake based on the user's goal
+- Fitness score based on activity, exercise, and BMI
+- Personalized recommendations
+- Weekly exercise tracking
+- Exercise type selection
+- Responsive dashboard
+- Light and dark mode support
+- Persian / RTL user interface
+- Animated UI with Framer Motion
+- Client-side assessment data persistence using Session Storage
+
+## Assessment
+
+Users can provide:
+
+- Age
+- Gender
+- Height
+- Weight
+- Daily activity level
+- Weekly exercise hours
+- Exercise types
+- Fitness goal
+
+The application uses this information to generate a personalized assessment dashboard.
+
+## Tech Stack
+
+- Next.js
+- TypeScript
+- React
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- Session Storage
+
+## Main Calculations
+
+FitMetric currently includes several health and fitness calculations:
+
+- Body Mass Index (BMI)
+- Healthy BMI-based weight range
+- Ideal weight
+- Basal Metabolic Rate (BMR)
+- Total Daily Energy Expenditure (TDEE)
+- Recommended calorie intake
+- Fitness score
 
 ## Getting Started
 
@@ -17,20 +76,3 @@ bun dev
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
