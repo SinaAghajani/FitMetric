@@ -130,7 +130,7 @@ export default function ResultPage() {
 
           <Link
             href="/assessment"
-            className="mt-6 inline-flex items-center gap-2 rounded-2xl bg-primary px-6 py-3 text-xs font-black text-white transition-all duration-300 hover:-translate-y-1"
+            className="mt-6 inline-flex items-center gap-2 rounded-2xl bg-primary px-6 py-3 text-xs font-black text-white! transition-all duration-300 hover:-translate-y-1"
           >
             شروع ارزیابی
             <ArrowRight size={15} />

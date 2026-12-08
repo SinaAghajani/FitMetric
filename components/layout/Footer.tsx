@@ -4,18 +4,9 @@ import Link from "next/link";
 import { Activity, ArrowLeft, HeartPulse, Sparkles } from "lucide-react";
 
 const quickLinks = [
-  {
-    label: "خانه",
-    href: "/",
-  },
-  {
-    label: "ارزیابی بدنی",
-    href: "/assessment",
-  },
-  {
-    label: "نتیجه ارزیابی",
-    href: "/result",
-  },
+  { label: "خانه", href: "/" },
+  { label: "ارزیابی بدنی", href: "/assessment" },
+  { label: "نتیجه ارزیابی", href: "/result" },
 ];
 
 export default function Footer() {
@@ -23,9 +14,7 @@ export default function Footer() {
     <footer className="relative overflow-hidden border-t border-theme">
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="absolute -right-32 top-10 h-72 w-72 rounded-full bg-primary/8 blur-[120px]" />
-
         <div className="absolute -left-32 bottom-0 h-64 w-64 rounded-full bg-violet-500/5 blur-[110px]" />
-
         <div className="absolute inset-0 bg-grid opacity-20" />
       </div>
 
@@ -41,7 +30,6 @@ export default function Footer() {
                 <div className="text-lg font-black tracking-tight">
                   FitMetric
                 </div>
-
                 <div className="text-[10px] text-muted">
                   شناخت بهتر، حرکت هوشمندانه‌تر
                 </div>
@@ -56,7 +44,7 @@ export default function Footer() {
 
             <Link
               href="/assessment"
-              className="group mt-6 inline-flex items-center gap-2 rounded-2xl bg-primary px-5 py-3 text-xs font-bold text-white shadow-lg shadow-primary/15 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/20"
+              className="group mt-6 inline-flex items-center gap-2 rounded-2xl bg-primary px-5 py-3 text-xs font-bold text-white! shadow-lg shadow-primary/15 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/20"
             >
               شروع ارزیابی
               <ArrowLeft
@@ -71,7 +59,6 @@ export default function Footer() {
               <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary/10 text-primary-light">
                 <Sparkles size={15} />
               </div>
-
               <h3 className="text-sm font-bold">دسترسی سریع</h3>
             </div>
 
@@ -86,7 +73,6 @@ export default function Footer() {
                     size={12}
                     className="translate-x-1 opacity-0 transition-all duration-300 group-hover:translate-x-0 group-hover:opacity-100"
                   />
-
                   <span>{link.label}</span>
                 </Link>
               ))}
@@ -98,7 +84,6 @@ export default function Footer() {
               <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-500">
                 <HeartPulse size={15} />
               </div>
-
               <h3 className="text-sm font-bold">درباره ارزیابی</h3>
             </div>
 
@@ -110,7 +95,6 @@ export default function Footer() {
             <div className="mt-5 rounded-2xl border border-theme bg-(--card)/60 p-4 backdrop-blur-xl">
               <div className="flex items-center gap-3">
                 <div className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" />
-
                 <span className="text-[10px] text-muted">
                   سیستم ارزیابی فعال است
                 </span>
@@ -121,15 +105,18 @@ export default function Footer() {
 
         <div className="my-10 h-px bg-linear-to-l from-transparent via-(--border) to-transparent" />
 
-        <div className="flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-right">
+        <div className="flex flex-col items-center justify-between gap-5 text-center sm:flex-row sm:text-right">
           <div className="text-[10px] text-muted">
             © {new Date().getFullYear()} FitMetric. تمامی حقوق محفوظ است.
           </div>
 
-          <div className="flex items-center gap-2 text-[10px] text-muted">
-            <span>ساخته شده برای</span>
+          <div className="flex flex-col items-center gap-2 sm:items-end">
+            <div className="flex items-center gap-2 text-[10px] text-muted">
+              <span>طراحی و توسعه توسط</span>
+              <span className="font-bold text-primary-light">سینا آقاجانی</span>
+            </div>
 
-            <span className="text-primary-light">
+            <span className="text-[10px] text-muted">
               شناخت بهتر و حرکت هوشمندانه‌تر
             </span>
           </div>

@@ -1,17 +1,11 @@
 import Link from "next/link";
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 
-type ButtonVariant =
-  | "primary"
-  | "secondary"
-  | "ghost"
-  | "danger"
-  | "success";
+type ButtonVariant = "primary" | "secondary" | "ghost" | "danger" | "success";
 
 type ButtonSize = "sm" | "md" | "lg" | "icon";
 
-interface ButtonProps
-  extends ButtonHTMLAttributes<HTMLButtonElement> {
+interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: ReactNode;
   variant?: ButtonVariant;
   size?: ButtonSize;
@@ -22,19 +16,17 @@ interface ButtonProps
 
 const variants: Record<ButtonVariant, string> = {
   primary:
-    "bg-primary text-white shadow-lg shadow-primary/20 hover:-translate-y-0.5 hover:shadow-primary/30 hover:bg-primary/90",
+    "bg-primary shadow-lg shadow-primary/20 hover:-translate-y-0.5 hover:shadow-primary/30 hover:bg-primary/90",
 
   secondary:
-    "border border-white/[0.08] bg-white/[0.04] text-foreground hover:bg-white/[0.08] hover:border-white/[0.12]",
+    "border border-white/[0.08] bg-white/[0.04] hover:bg-white/[0.08] hover:border-white/[0.12]",
 
-  ghost:
-    "bg-transparent text-muted hover:bg-white/[0.05] hover:text-foreground",
+  ghost: "bg-transparent hover:bg-white/[0.05]",
 
-  danger:
-    "bg-rose-500/10 text-rose-400 border border-rose-500/10 hover:bg-rose-500/15",
+  danger: "bg-rose-500/10 border border-rose-500/10 hover:bg-rose-500/15",
 
   success:
-    "bg-emerald-500/10 text-emerald-400 border border-emerald-500/10 hover:bg-emerald-500/15",
+    "bg-emerald-500/10 border border-emerald-500/10 hover:bg-emerald-500/15",
 };
 
 const sizes: Record<ButtonSize, string> = {
@@ -61,6 +53,7 @@ export default function Button({
     justify-center
     gap-2
     font-bold
+    !text-white
     transition-all
     duration-300
     focus:outline-none
@@ -80,7 +73,6 @@ export default function Button({
         className="h-4 w-4 animate-spin rounded-full border-2 border-current border-t-transparent"
         aria-hidden="true"
       />
-
       <span>در حال پردازش...</span>
     </>
   ) : (
@@ -89,18 +81,22 @@ export default function Button({
 
   if (href) {
     return (
-      <Link href={href} className={classes}>
+      <Link
+        href={href}
+        aria-disabled={disabled || loading}
+        tabIndex={disabled || loading ? -1 : undefined}
+        className={`
+          ${classes}
+          ${disabled || loading ? "pointer-events-none opacity-50" : ""}
+        `}
+      >
         {content}
       </Link>
     );
   }
 
   return (
-    <button
-      {...props}
-      disabled={disabled || loading}
-      className={classes}
-    >
+    <button {...props} disabled={disabled || loading} className={classes}>
       {content}
     </button>
   );

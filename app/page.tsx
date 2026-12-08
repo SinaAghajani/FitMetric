@@ -12,7 +12,7 @@ import {
   HeartPulse,
   Sparkles,
   Target,
-} from "lucide-react"
+} from "lucide-react";
 import BodyOverview from "@/components/home/BodyOverview";
 import { calculateAll, type CalculationInput } from "@/lib/calculations";
 import Navbar from "@/components/layout/Navbar";
@@ -226,7 +226,7 @@ export default function HomePage() {
               >
                 بدنت را بهتر بشناس،
                 <br />
-                <span className="bg-linear-to-l from-violet-300 via-primary-light to-primary bg-clip-text text-transparent">
+                <span className="bg-linear-to-l from-violet-800 via-primary-light to-primary bg-clip-text text-transparent">
                   هوشمندانه‌تر حرکت‌کن.
                 </span>
               </motion.h1>
@@ -245,7 +245,7 @@ export default function HomePage() {
               >
                 <Link
                   href="/assessment"
-                  className="group inline-flex h-14 items-center justify-center gap-3 rounded-2xl bg-primary px-7 text-sm font-bold text-white shadow-xl shadow-primary/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/30"
+                  className="group inline-flex h-14 items-center justify-center gap-3 rounded-2xl bg-primary px-7 text-sm font-bold text-white! shadow-xl shadow-primary/20 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-primary/30"
                 >
                   <span>شروع ارزیابی</span>
 
@@ -434,7 +434,7 @@ export default function HomePage() {
 
               <Link
                 href="/assessment"
-                className="group flex shrink-0 items-center gap-3 rounded-2xl bg-primary px-6 py-4 text-sm font-bold text-white shadow-xl shadow-primary/20 transition-all duration-300 hover:-translate-y-1"
+                className="group flex shrink-0 items-center gap-3 rounded-2xl bg-primary px-6 py-4 text-sm font-bold text-white! shadow-xl shadow-primary/20 transition-all duration-300 hover:-translate-y-1"
               >
                 شروع ارزیابی
                 <ArrowLeft
