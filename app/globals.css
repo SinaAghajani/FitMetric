@@ -80,12 +80,12 @@ body {
 
   color: var(--foreground);
 
-  font-family:
-    var(--font-vazirmatn),
-    Vazirmatn,
-    Tahoma,
-    Arial,
-    sans-serif;
+font-family:
+  var(--font-vazirmatn, "Vazirmatn"),
+  "Vazirmatn",
+  Tahoma,
+  Arial,
+  sans-serif;
 
   transition:
     background-color 500ms ease,

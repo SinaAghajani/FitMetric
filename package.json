@@ -9,6 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/vazirmatn": "^5.3.1",
     "@hookform/resolvers": "^5.9.0",
     "framer-motion": "^13.1.0",
     "lucide-react": "^1.31.0",
@@ -21,6 +26,8 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.1.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

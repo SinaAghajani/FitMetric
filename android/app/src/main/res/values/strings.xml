@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FitMetric</string>
+    <string name="title_activity_main">FitMetric</string>
+    <string name="package_name">ir.sinaaghajani.fitmetric</string>
+    <string name="custom_url_scheme">ir.sinaaghajani.fitmetric</string>
+</resources>
